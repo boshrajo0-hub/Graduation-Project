@@ -1,4 +1,4 @@
-USE [HealthComplexDB]
+USE [HealthCareCenterDB]
 GO
 /****** Object:  Table [dbo].[Appointments]    Script Date: 25/11/2026 10:20:42 م ******/
 SET ANSI_NULLS ON
